@@ -1,0 +1,33 @@
+let T = [17,38,10,25,72];
+T.sort(function(a,b){reutn a-b;};);
+var i;
+for(i of T){
+console.log(i);
+}
+T.push(12);
+for(i of T){
+console.log(i);
+}
+T.reverse();
+for(i of T){
+console.log(i);
+}
+for(i=0;i<T.length();i++){
+    if(T[i]===17){
+        console.log(i);
+    }
+}
+for(i=0;i<T.length();i++){
+    if(T[i]===38){
+        T.splice(i);
+    }
+}
+for(i=2;i<4;i++){
+        console.log(T[i]);
+}
+for(i=2;i<T.length();i++){
+        console.log(T[i]);
+}
+for(i=3;i<T.length();i++){
+        console.log(T[i]);
+}

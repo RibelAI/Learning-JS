@@ -1,0 +1,12 @@
+let liste =[];
+const abc ="abc";
+const de = "de";
+for (var i of abc.split("")){
+    for(var j of de.split("")){
+        liste.push(i+j);
+    }
+
+}
+for(var i of liste){
+    console.log(i);
+}

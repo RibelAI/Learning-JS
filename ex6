@@ -1,0 +1,26 @@
+let joursSemaine = [
+lundi,
+mardi,mercredi,
+jeudi,vendredi,samedi,dimanche];
+console.log(joursSemaine[2]);
+joursSemaine.push(Funday);
+joursSemaine.pop();
+joursSemaine.unshift("Pré-Lundi");
+joursSemaine.shift();
+
+for (let num of joursSemaine){
+    console.log(num);
+}
+
+
+let longeurjours=[24,
+24,24,
+24,24,24,24];
+
+let plus6jours = [mercredi,
+vendredi,dimanche];
+var L =0;
+for (var i = 0;i<7;i++){
+    L += joursSemaine[i].length;
+}
+console.log(L);

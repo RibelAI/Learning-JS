@@ -1,0 +1,17 @@
+let name = prompt("Enter the input");
+let a = ""
+let S = ""
+for(var i of name.split("")){
+    if(/[a-zA-Z]/.test(i)){
+        a +=i;
+    }
+
+}
+let array = a.split("");
+array[0] = array[0].toUpperCase();
+
+for(var i of array){
+    S += i;
+
+}
+alert (S);
